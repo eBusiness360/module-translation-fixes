@@ -1,0 +1,23 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<!--
+    Copie de Magento_Ui::templates/grid/paging/paging.html (Magento 2.4.8), substituee par la map
+    RequireJS de maxcode/module-translation-fixes. Seule modification : le « of » du nombre de
+    pages, ecrit en dur dans le gabarit, passe par $t('of %1'), traduisible par les packs de langue.
+-->
+<div class="admin__data-grid-pager-wrap">
+    <scope args="sizes" render=""></scope>
+
+    <div class="admin__data-grid-pager">
+        <button class="action-previous" type="button" attr="title: $t('Previous Page')" click="prev" disable="isFirst()"></button>
+        <!-- ko if: showTotalRecords -->
+        <input class="admin__control-text" type="number" data-ui-id="current-page-input" attr="id: ++ko.uid" ko-value="_current">
+        <label class="admin__control-support-text" attr="for: ko.uid" text="$t('of %1').replace('%1', pages)"></label>
+        <!-- /ko -->
+        <button class="action-next" type="button" attr="title: $t('Next Page')" click="next" disable="isLast()"></button>
+    </div>
+</div>

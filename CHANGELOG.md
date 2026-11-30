@@ -9,7 +9,27 @@
   JavaScript dictionary (`js-translation.json`) from the raw file text, backslash included, while the
   page looks the phrase up without it, so the translation never matched. A JavaScript file, never
   loaded, now lists both phrases without the backslash so that the dictionary includes them.
-  Requires a static content deployment.
+- Grid pagination: “of 980” next to the page number is hard-coded in `Magento_Ui`'s
+  `grid/paging/paging.html`. A copy of the template, swapped in through the RequireJS `map`, passes
+  it through `$t('of %1')`.
+- Configurable product, variations matrix: “Choose a different Product” is raw text in
+  `actions-list.html`. Same treatment: a copy swapped in through the RequireJS `map`.
+- Configuration > Advanced > Admin, “Startup Page”: the whole list showed the raw menu titles.
+  They are now translated, indentation kept.
+- Page layouts (“1 column”, “2 columns with right bar”, “Page -- Full Width”…) in the CMS page
+  grid filter and the default layout settings: declared translatable in `layouts.xml` but returned
+  raw by the page layout configuration. Translated at the source.
+- CAPTCHA “Forms” lists (customer and admin): Magento fills them with the raw `config.xml` labels.
+  Translated.
+- “Themes” page title (Content > Design > Themes), set without `__()`.
+- Tax rule, editable list of tax rates: “Add”, “Edit”, “Delete”, “Cancel”, “Enter new option”,
+  “Add new value”, the “0 selected” counter and “Click to edit” were hard-coded in the jQuery
+  plugins of `lib/web`. Passed through `$t()`.
+- Date pickers: the hidden labels “Select month” and “Select year” (screen readers) added to the
+  admin calendar configuration, translated.
+
+Requires a static content deployment. The translations come from the language pack
+(`maxcode/language-fr_fr` 2.0.4 or later for French).
 
 ## [1.0.3] — 2026-11-20
 

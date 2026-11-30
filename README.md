@@ -25,6 +25,14 @@ language pack (for French, [`maxcode/language-fr_fr`](https://github.com/eBusine
 | Admin media gallery | `Manage Gallery`, `Media Gallery` (also repairs the “Delete Images” mode once they are translated) |
 | Image deletion confirmation | `Used In` (the “used in the following content” warning survives its translation) |
 | Admin grids: active filters bar, attribute picker of the product form | `Active filters:`, `Selected Attributes:` (their templates escape the colon, so the JavaScript dictionary never matched them) |
+| Pagination of every admin grid | `of %1` (“of 980” next to the page number) |
+| Configurable product, variations matrix | `Choose a different Product` |
+| “Startup Page” setting | every admin menu title of the list |
+| Page layouts (CMS grid filter, default layouts) | `1 column`, `2 columns with right bar`, `Page -- Full Width`… |
+| CAPTCHA “Forms” lists (customer and admin) | `Create user`, `Forgot password`, `Checkout/Placing Order`… |
+| Themes page | page title `Themes` |
+| Tax rule, list of tax rates | `Add`, `Edit`, `Delete`, `Cancel`, `Enter new option`, `Add new value`, `selected`, `Click to edit` |
+| Date pickers | hidden labels `Select month`, `Select year` |
 
 ## Installation
 

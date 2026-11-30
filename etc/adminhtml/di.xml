@@ -6,4 +6,21 @@
         <plugin name="maxcode_translation_fixes_login_as_customer_label"
                 type="Maxcode\TranslationFixes\Plugin\LoginAsCustomer\TraduireLibelleBouton"/>
     </type>
+    <type name="Magento\Config\Model\Config\Source\Admin\Page">
+        <plugin name="maxcode_translation_fixes_startup_page"
+                type="Maxcode\TranslationFixes\Plugin\Config\TraduirePageDemarrage"/>
+    </type>
+    <type name="Magento\Framework\View\PageLayout\Config">
+        <plugin name="maxcode_translation_fixes_page_layouts"
+                type="Maxcode\TranslationFixes\Plugin\PageLayout\TraduireDispositions"/>
+    </type>
+    <!-- Declare sur la classe abstraite : les sources Frontend et Backend en heritent. -->
+    <type name="Magento\Captcha\Model\Config\Form\AbstractForm">
+        <plugin name="maxcode_translation_fixes_captcha_forms"
+                type="Maxcode\TranslationFixes\Plugin\Captcha\TraduireFormulaires"/>
+    </type>
+    <type name="Magento\Theme\Block\Html\Title">
+        <plugin name="maxcode_translation_fixes_page_title"
+                type="Maxcode\TranslationFixes\Plugin\Theme\TraduireTitrePage"/>
+    </type>
 </config>
