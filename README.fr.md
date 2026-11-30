@@ -24,6 +24,7 @@ pack de langue (pour le français, [`maxcode/language-fr_fr`](https://github.com
 | Bouton « Login as Customer » (pages client et commande) | `Login as Customer` |
 | Galerie multimédia de l'administration | `Manage Gallery`, `Media Gallery` (répare aussi le mode « Delete Images » une fois ces chaînes traduites) |
 | Confirmation de suppression d'image | `Used In` (l'avertissement « utilisée dans les contenus suivants » survit à sa traduction) |
+| Grilles de l'administration : barre des filtres actifs, sélecteur d'attributs de la fiche produit | `Active filters:`, `Selected Attributes:` (leurs gabarits échappent les deux-points, le dictionnaire JavaScript ne les trouvait jamais) |
 
 ## Installation
 

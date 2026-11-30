@@ -1,5 +1,16 @@
 # Changelog — maxcode/module-translation-fixes
 
+## [1.1.0] — 2026-11-30
+
+### Fixed
+- Admin grids: “Active filters:” (bar of the active filters, e.g. the order grid) and “Selected
+  Attributes:” (attribute picker of the product form) stayed in English whatever the language pack.
+  Their Knockout templates escape the colon (`translate="'Active filters\\:'"`): Magento builds the
+  JavaScript dictionary (`js-translation.json`) from the raw file text, backslash included, while the
+  page looks the phrase up without it, so the translation never matched. A JavaScript file, never
+  loaded, now lists both phrases without the backslash so that the dictionary includes them.
+  Requires a static content deployment.
+
 ## [1.0.3] — 2026-11-20
 
 ### Changed
