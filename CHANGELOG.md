@@ -1,5 +1,10 @@
 # Changelog — maxcode/module-translation-fixes
 
+## [1.1.1] - 2026-12-02 — Maxcode Core installé avec le module
+
+### Modifié
+- `maxcode/module-core` (^1.0.11) est requis par composer et `Maxcode_Core` figure dans la `sequence` du module : Maxcode Core est toujours installé avec lui.
+
 ## [1.1.0] — 2026-11-30
 
 ### Fixed
