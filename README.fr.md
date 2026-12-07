@@ -33,6 +33,7 @@ pack de langue (pour le français, [`maxcode/language-fr_fr`](https://github.com
 | Page des thèmes | titre `Themes` |
 | Règle de taxe, liste des taux | `Add`, `Edit`, `Delete`, `Cancel`, `Enter new option`, `Add new value`, `selected`, `Click to edit` |
 | Sélecteurs de date | étiquettes masquées `Select month`, `Select year` |
+| Historique de commande (compte client, page commande du BO) | `Order Placed by Store Administrator` (commentaire ajouté par Magento à toute commande passée depuis l'administration, enregistré sans traduction ; corrige aussi les commandes passées) |
 
 ## Installation
 

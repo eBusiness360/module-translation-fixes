@@ -23,4 +23,8 @@
         <plugin name="maxcode_translation_fixes_page_title"
                 type="Maxcode\TranslationFixes\Plugin\Theme\TraduireTitrePage"/>
     </type>
+    <type name="Magento\Sales\Model\Order\Status\History">
+        <plugin name="maxcode_translation_fixes_admin_order_comment"
+                type="Maxcode\TranslationFixes\Plugin\Sales\TraduireCommentaireCommandeAdmin"/>
+    </type>
 </config>

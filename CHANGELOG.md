@@ -1,5 +1,15 @@
 # Changelog — maxcode/module-translation-fixes
 
+## [1.2.0] - 2026-12-07 — Commentaire « Order Placed by Store Administrator »
+
+### Corrigé
+- Historique de commande (compte client et page commande du BO) : le commentaire « Order Placed by Store
+  Administrator », ajouté par `Magento_LoginAsCustomerSales` à toute commande passée depuis l'administration
+  (ou via « Login as Customer ») et visible du client, restait en anglais. Il est enregistré sans `__()` et
+  les gabarits l'affichent tel quel. Un plugin sur `Order\Status\History::getComment()`, déclaré en zones
+  frontend et adminhtml seulement, traduit ce libellé exact à l'affichage : les commandes déjà passées sont
+  corrigées aussi, la base n'est pas modifiée, l'API et les exports gardent la valeur stockée.
+
 ## [1.1.1] - 2026-12-02 — Maxcode Core installé avec le module
 
 ### Modifié

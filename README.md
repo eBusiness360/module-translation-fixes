@@ -33,6 +33,7 @@ language pack (for French, [`maxcode/language-fr_fr`](https://github.com/eBusine
 | Themes page | page title `Themes` |
 | Tax rule, list of tax rates | `Add`, `Edit`, `Delete`, `Cancel`, `Enter new option`, `Add new value`, `selected`, `Click to edit` |
 | Date pickers | hidden labels `Select month`, `Select year` |
+| Order history (customer account, admin order page) | `Order Placed by Store Administrator` (comment added by Magento to every order placed from the admin, stored untranslated; also fixes past orders) |
 
 ## Installation
 
