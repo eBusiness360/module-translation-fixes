@@ -1,5 +1,16 @@
 # Changelog — maxcode/module-translation-fixes
 
+## [1.3.0] - 2026-12-10 — Libellé du champ dans les erreurs d'adresse
+
+### Corrigé
+- Carnet d'adresses, BO, API : les erreurs « champ requis » des validateurs d'adresse du cœur
+  (`Validator\General`, `Validator\Country`) affichaient le code de l'attribut (« "street" is required »,
+  « city », « telephone », « postcode », « countryId »…). Le gabarit est traduit avant l'insertion du code :
+  aucun CSV ne pouvait traduire le nom du champ. Un plugin sur `Address\CompositeValidator::validate()`
+  remplace le code par le libellé de l'attribut d'adresse client (libellé de la boutique, sinon libellé par
+  défaut), passé par `__()` pour que les packs de langue le traduisent. Un code inconnu reste tel quel.
+- Déploiement : nouveau plugin, vider tout le cache (`cache:flush`) pour qu'il soit pris en compte.
+
 ## [1.2.0] - 2026-12-07 — Commentaire « Order Placed by Store Administrator »
 
 ### Corrigé
