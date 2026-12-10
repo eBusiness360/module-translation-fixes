@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Erreurs d'adresse « "%fieldName" is required » : libellé du champ au lieu de son code (toutes zones). -->
+    <type name="Magento\Customer\Model\Address\CompositeValidator">
+        <plugin name="maxcode_translation_fixes_address_field_labels"
+                type="Maxcode\TranslationFixes\Plugin\Customer\LibellesChampsAdresse"/>
+    </type>
+</config>
