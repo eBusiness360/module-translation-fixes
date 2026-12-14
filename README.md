@@ -26,6 +26,7 @@ language pack (for French, [`maxcode/language-fr_fr`](https://github.com/eBusine
 | Image deletion confirmation | `Used In` (the “used in the following content” warning survives its translation) |
 | Admin grids: active filters bar, attribute picker of the product form | `Active filters:`, `Selected Attributes:` (their templates escape the colon, so the JavaScript dictionary never matched them) |
 | Pagination of every admin grid | `of %1` (“of 980” next to the page number) |
+| Mass action confirmation of every admin grid | `(%1 record)`, `(%1 records)` (“(1 record)” after the question) |
 | Configurable product, variations matrix | `Choose a different Product` |
 | “Startup Page” setting | every admin menu title of the list |
 | Page layouts (CMS grid filter, default layouts) | `1 column`, `2 columns with right bar`, `Page -- Full Width`… |

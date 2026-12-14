@@ -25,6 +25,10 @@ var config = {
             },
             'mage/calendar': {
                 'Maxcode_TranslationFixes/js/calendar-mixin': true
+            },
+            // « (1 record) » ecrit en dur dans la confirmation des actions de masse des grilles.
+            'Magento_Ui/js/grid/massactions': {
+                'Maxcode_TranslationFixes/js/grid/massactions-mixin': true
             }
         }
     }

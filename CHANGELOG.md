@@ -1,5 +1,15 @@
 # Changelog — maxcode/module-translation-fixes
 
+## [1.4.0] - 2026-12-14 — « (1 record) » des actions de masse
+
+### Corrigé
+- Grilles de l'administration : la confirmation de toute action de masse (« Supprimer », « Désactiver »…)
+  finissait par « (1 record) » ou « (3 records) ». `Magento_Ui/js/grid/massactions` écrit ce texte en dur,
+  sans `$t()`. Un mixin reprend sa méthode `_confirm` avec les phrases `(%1 record)` et `(%1 records)` ;
+  `tree-massactions` en hérite. `showTotalRecords` est respecté comme dans Magento. La traduction vient du
+  pack de langue (`maxcode/language-fr_fr` ≥ 2.1.4 : « (1 élément) », « (3 éléments) »).
+- Déploiement : redéployer les fichiers statiques de l'administration.
+
 ## [1.3.0] - 2026-12-10 — Libellé du champ dans les erreurs d'adresse
 
 ### Corrigé

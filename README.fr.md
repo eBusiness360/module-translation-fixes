@@ -26,6 +26,7 @@ pack de langue (pour le français, [`maxcode/language-fr_fr`](https://github.com
 | Confirmation de suppression d'image | `Used In` (l'avertissement « utilisée dans les contenus suivants » survit à sa traduction) |
 | Grilles de l'administration : barre des filtres actifs, sélecteur d'attributs de la fiche produit | `Active filters:`, `Selected Attributes:` (leurs gabarits échappent les deux-points, le dictionnaire JavaScript ne les trouvait jamais) |
 | Pagination de toutes les grilles de l'administration | `of %1` (« of 980 » à côté du numéro de page) |
+| Confirmation des actions de masse de toutes les grilles de l'administration | `(%1 record)`, `(%1 records)` (« (1 record) » après la question) |
 | Produit configurable, matrice des variantes | `Choose a different Product` |
 | Réglage « Startup Page » | tous les titres du menu de l'administration de la liste |
 | Dispositions de page (filtre de la grille CMS, dispositions par défaut) | `1 column`, `2 columns with right bar`, `Page -- Full Width`… |
